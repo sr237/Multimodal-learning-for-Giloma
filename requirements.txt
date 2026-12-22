@@ -1,0 +1,8 @@
+torch>=2.3
+monai>=1.3
+nibabel
+numpy
+pandas
+openpyxl
+scikit-learn
+tqdm
